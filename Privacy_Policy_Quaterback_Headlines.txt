@@ -1,0 +1,96 @@
+# Privacy Policy – Quaterback Headlines (QB Headlines)
+
+**Last updated: 30 November 2026**
+
+**Developer:** No Boundary Developments  
+**Contact:** noboundrydevelopments@gmail.com
+
+## 1. Introduction
+
+No Boundary Developments ("we", "our" or "us") respects your privacy. This Privacy Policy explains how Quaterback Headlines ("QB Headlines" or "the App") handles information when you use the game.
+QB Headlines does not require users to create an account or register to play.
+
+## 2. Information Stored Locally
+
+The App stores certain gameplay information on your device to maintain your progress and preferences.
+
+This may include:
+- Current game level.
+- Selected player.
+- Music preferences.
+
+This information is stored locally using SQLite and Unity PlayerPrefs.
+We do not require you to submit personal information to play the game.
+Locally stored information is generally removed when you uninstall the App. However, device backups may retain copies according to your device and backup settings.
+
+## 3. Advertising and Third-Party Services
+
+QB Headlines displays advertisements through third-party advertising services, including:
+
+- Unity Ads.
+- ironSource.
+- Google AdMob.
+
+These services are used to provide rewarded and interstitial advertisements.
+
+These advertising providers may collect or process information through their SDKs, which may include:
+- Device information and operating system details.
+- IP address.
+- Advertising identifiers, where available.
+- Advertising impressions and interactions.
+- Technical information relating to advertising delivery and performance.
+
+The information collected and how it is used depend on the advertising provider, SDK version, configuration, device settings and applicable permissions.
+These providers operate under their own privacy policies:
+
+- Unity: https://unity.com/legal/privacy-policy
+- ironSource: https://www.is.com/privacy-policy/
+- Google: https://policies.google.com/privacy
+
+We encourage users to review these policies to understand how their information may be processed by the advertising providers.
+
+## 4. Location Information
+
+QB Headlines does not provide a gameplay feature that requires users to share their precise device location.
+However, third-party advertising services may process information such as IP addresses, which can be used to estimate a device's general geographic location.
+This is different from accessing the device's precise GPS location. The information processed depends on the advertising SDKs and their configuration.
+
+## 5. Notifications
+
+The App may request permission to send notifications through the device's operating system.
+Users can allow or decline notification permissions and can change their preferences through their device settings.
+
+## 6. App Tracking Transparency (ATT)
+
+App Tracking Transparency is an Apple framework that allows users to control whether an app can track their activity across other companies' apps and websites.
+Based on the current build configuration, QB Headlines does not appear to request permission through Apple's App Tracking Transparency framework.
+This does not mean that third-party advertising providers do not collect device or advertising information. Their data collection and use are subject to their respective privacy policies and the configuration of the SDKs integrated into the App.
+If the App's tracking practices or advertising SDK configuration change, this Privacy Policy will be updated accordingly.
+
+## 7. Data Sharing
+
+No Boundary Developments does not sell personal information collected directly by the App.
+Information may be processed by the third-party advertising providers described in this policy to deliver, measure and support advertisements, subject to their respective privacy policies and applicable requirements.
+
+## 8. Data Retention and Deletion
+
+Gameplay information is stored locally on the user's device.
+Local gameplay data is generally removed when the App is uninstalled, although device backups may retain copies.
+Information processed by third-party advertising providers is subject to their respective retention and deletion policies. Users can consult the providers' privacy policies for further information.
+For questions about information handled directly by No Boundary Developments, users can contact us using the details below.
+
+## 9. Children's Privacy
+
+QB Headlines is intended for a general audience and is not specifically designed for children.
+We do not knowingly request personal information directly from children.
+
+## 10. Changes to This Privacy Policy
+
+We may update this Privacy Policy when the App's features, advertising services or data practices change.
+Any updates will be reflected in the revised policy, together with an updated revision date.
+
+## 11. Contact Us
+
+If you have questions about this Privacy Policy or the App's privacy practices, you can contact us at:
+**No Boundary Developments**
+Email: noboundrydevelopments@gmail.com
